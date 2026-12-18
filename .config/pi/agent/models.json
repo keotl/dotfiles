@@ -21,6 +21,12 @@
           "name": "qwen4-35b-a3b-q4",
           "reasoning": true,
           "contextWindow": 1000000
+        },
+        {
+          "id": "deepseek-4.1-flash-q2",
+          "name": "deepseek-4.1-flash-q2",
+          "reasoning": true,
+          "contextWindow": 1000000
         }
       ]
     }
