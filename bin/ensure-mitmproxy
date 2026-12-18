@@ -1,0 +1,3 @@
+#!/bin/sh
+cd ~/apps/proxy-tools
+podman compose up --build -d

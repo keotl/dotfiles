@@ -61,7 +61,7 @@ FROM ubuntu:26.04
 
 # Install basic tools and dependencies
 RUN apt-get update && apt-get install -y \
-    ca-certificates nodejs npm curl jq fd-find ripgrep
+    ca-certificates nodejs npm curl jq fd-find ripgrep git
 
 RUN ln -s /usr/bin/fdfind /usr/local/bin/fd
 
@@ -241,7 +241,7 @@ while [[ $# -gt 0 ]]; do
             ;;
     esac
 done
-
+ensure-mitmproxy
 if [ "$SHELL_MODE" -eq 1 ]; then
     main
 else
