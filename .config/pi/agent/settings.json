@@ -1,8 +1,8 @@
 {
   "lastChangelogVersion": "0.73.1",
   "defaultProvider": "marcel",
-  "defaultModel": "qwen3.8-27b-q8",
-  "defaultThinkingLevel": "medium",
+  "defaultModel": "qwen4-35b-a3b-q4",
+  "defaultThinkingLevel": "low",
   "hideThinkingBlock": false,
   "enableInstallTelemetry": false
 }
