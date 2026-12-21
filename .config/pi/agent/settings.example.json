@@ -1,0 +1,6 @@
+{
+  "httpIdleTimeoutMs": 3600000,
+  "retry": {
+    "enabled": false
+  }
+}
